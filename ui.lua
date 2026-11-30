@@ -16,7 +16,7 @@ local Config = {
     Secret          = "39484883", -- This makes the script ONLY run from the key script. Even if they copy the original obfuscated script to bypass the key, they won't be able to!
     
     -- [3] Scripts & Links
-    MainScriptURL   = "https://raw.githubusercontent.com/techphantom34/keys/main/script.lua", -- The raw URL of your main script
+    MainScriptURL   = "https://raw.githubusercontent.com/TechPhantom34/keys/refs/heads/main/script.lua", -- The raw URL of your main script
     
     -- [4] Social Media Settings (Set to true to show, false to hide)
     ShowDiscord     = false,
